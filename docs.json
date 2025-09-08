@@ -62,9 +62,12 @@
               "api-reference/endpoint/get",
               "api-reference/endpoint/create",
               "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook",
-              "api-reference/icm-b2b-basket-0x2x1.yaml"
+              "api-reference/endpoint/webhook"
             ]
+          },
+          {
+            "group": "Basket API Test",
+            "openapi": "api-reference/icm-b2b-basket-0x2x1.yaml"
           }
         ]
       }
